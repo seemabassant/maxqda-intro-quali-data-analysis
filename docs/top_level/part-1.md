@@ -7,11 +7,11 @@ maintainer:
     - name: Kelly Schultz
       link: https://library.utoronto.ca/staff/kelly-schultz
 title: Part 1 - Import/Export, Coding, and Memos
-parent: Introduction to Using MAXQDA for Qualitative Data Analysis
 nav_order: 1 
 layout: default
 has_children: true 
-has_toc: true
+has_toc: false
 ---
+## Part 1
 
 **Technique**: [Qualitative Data Analysis](https://mdlutoronto.github.io/tutorials-search/?technique=Qualitative+Data+Analysis) \| **Tools**: [MAXQDA](https://mdlutoronto.github.io/tutorials-search/?tool=MAXQDA) 
